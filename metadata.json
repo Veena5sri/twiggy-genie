@@ -1,0 +1,6 @@
+{
+  "name": "Twiggy Genie",
+  "description": "Order food from any AI assistant over MCP. Full commerce backend, Streamable HTTP MCP server with code-enforced safety guardrails, and streaming Genie web agent.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
