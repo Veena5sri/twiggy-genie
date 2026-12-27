@@ -6,3 +6,6 @@ coverage/
 *.log
 .env*
 !.env.example
+server.js
+data/twiggy_state.json
+data/twiggy_state.json.tmp
